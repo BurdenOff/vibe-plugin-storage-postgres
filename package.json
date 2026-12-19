@@ -70,13 +70,13 @@
     "postgresql",
     "encryption"
   ],
-  "homepage": "https://github.com/Algoshred/vibe-plugin-storage-postgres",
+  "homepage": "https://github.com/BurdenOff/vibe-plugin-storage-postgres",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Algoshred/vibe-plugin-storage-postgres.git"
+    "url": "git+https://github.com/BurdenOff/vibe-plugin-storage-postgres.git"
   },
   "bugs": {
-    "url": "https://github.com/Algoshred/vibe-plugin-storage-postgres/issues"
+    "url": "https://github.com/BurdenOff/vibe-plugin-storage-postgres/issues"
   },
   "packageManager": "bun@1.4.4",
   "boff": {
