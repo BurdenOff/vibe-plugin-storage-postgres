@@ -33,7 +33,7 @@
     "pg": "^8.23.1"
   },
   "devDependencies": {
-    "@burdenoff/toolchain": "2026.1226.2",
+    "@burdenoff/toolchain": "2026.1230.1",
     "@types/bun": "^1.5.0",
     "@types/pg": "^8.23.1",
     "knip": "^6.49.0",
